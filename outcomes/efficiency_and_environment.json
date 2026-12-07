@@ -1,0 +1,19 @@
+{
+  "architecture": "midas_small",
+  "params_M": 21.320545,
+  "GFLOPs_256x512": 18.380673024,
+  "latency_ms_mean": 11.399848619766999,
+  "latency_ms_std": 1.261158342733861,
+  "FPS": 87.72046308281934,
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "n_gpus_training": 1,
+  "total_train_GPU_hours": 14.839633721245661,
+  "versions": {
+    "torch": "2.14.0+cu126",
+    "timm": "1.0.31",
+    "albumentations": "2.0.8",
+    "opencv": "5.1.0",
+    "numpy": "2.4.6",
+    "python": "3.14.6"
+  }
+}
