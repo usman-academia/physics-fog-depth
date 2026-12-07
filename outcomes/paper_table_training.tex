@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Training dynamics on the validation scene (Scene06), mean $\pm$ std over seeds. Best ep.: epoch of the selected (EMA) checkpoint; Conv.\ ep.: first epoch within 1\% of the best selection score; Clear / 3D Fog / 3D Rain: validation AbsRel at the selected epoch; Gap: mean(fog, rain) $-$ clear AbsRel; Stab.: std of the selection score over the last five epochs; GPU-h: wall-clock training time on RTX 2050.}
+\label{tab:training_dynamics}
+\begin{tabular}{lcccccccc}
+\toprule
+Model & Best ep. & Conv. ep. & Clear & 3D Fog & 3D Rain & Gap & Stab. & GPU-h \\
+\midrule
+M1 & 17.0 {\scriptsize $\pm$ 6.2} & 13.7 {\scriptsize $\pm$ 4.2} & 0.1153 {\scriptsize $\pm$ 0.0005} & 0.1251 {\scriptsize $\pm$ 0.0011} & 0.1100 {\scriptsize $\pm$ 0.0018} & 0.0023 {\scriptsize $\pm$ 0.0015} & 0.0003 {\scriptsize $\pm$ 0.0004} & 0.81 {\scriptsize $\pm$ 0.15} \\
+M2 & 23.0 {\scriptsize $\pm$ 1.0} & 14.3 {\scriptsize $\pm$ 3.8} & \textbf{0.1119} {\scriptsize $\pm$ 0.0009} & 0.1319 {\scriptsize $\pm$ 0.0018} & 0.1105 {\scriptsize $\pm$ 0.0020} & 0.0093 {\scriptsize $\pm$ 0.0010} & \textbf{0.0001} {\scriptsize $\pm$ 0.0001} & 0.90 {\scriptsize $\pm$ 0.00} \\
+M3 & 16.3 {\scriptsize $\pm$ 8.1} & 11.3 {\scriptsize $\pm$ 3.8} & 0.1176 {\scriptsize $\pm$ 0.0038} & 0.1188 {\scriptsize $\pm$ 0.0020} & 0.1051 {\scriptsize $\pm$ 0.0012} & -0.0056 {\scriptsize $\pm$ 0.0024} & 0.0002 {\scriptsize $\pm$ 0.0000} & 0.77 {\scriptsize $\pm$ 0.15} \\
+M4 & 23.3 {\scriptsize $\pm$ 2.1} & 16.0 {\scriptsize $\pm$ 1.0} & 0.1132 {\scriptsize $\pm$ 0.0025} & 0.1200 {\scriptsize $\pm$ 0.0029} & \textbf{0.1044} {\scriptsize $\pm$ 0.0020} & -0.0010 {\scriptsize $\pm$ 0.0008} & 0.0002 {\scriptsize $\pm$ 0.0001} & 0.89 {\scriptsize $\pm$ 0.00} \\
+M5 & 16.3 {\scriptsize $\pm$ 6.1} & 11.0 {\scriptsize $\pm$ 3.0} & 0.1148 {\scriptsize $\pm$ 0.0017} & \textbf{0.1033} {\scriptsize $\pm$ 0.0020} & 0.1144 {\scriptsize $\pm$ 0.0016} & -0.0060 {\scriptsize $\pm$ 0.0003} & 0.0002 {\scriptsize $\pm$ 0.0002} & 0.80 {\scriptsize $\pm$ 0.11} \\
+M6 & 13.7 {\scriptsize $\pm$ 4.2} & 11.3 {\scriptsize $\pm$ 3.1} & 0.1154 {\scriptsize $\pm$ 0.0011} & 0.1040 {\scriptsize $\pm$ 0.0010} & 0.1083 {\scriptsize $\pm$ 0.0016} & \textbf{-0.0092} {\scriptsize $\pm$ 0.0010} & 0.0001 {\scriptsize $\pm$ 0.0001} & 0.77 {\scriptsize $\pm$ 0.15} \\
+\bottomrule
+\end{tabular}
+\end{table}
